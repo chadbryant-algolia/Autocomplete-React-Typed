@@ -11,3 +11,12 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Add your own icon, e.g. font-awesome, inline SVG, background-image: */
+.aa-SubmitButton.my-autocomplete-submit::before {
+  content: url("logo.svg");
+}
+
+.aa-SubmitIcon {
+  display: none;
+}

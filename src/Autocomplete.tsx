@@ -41,6 +41,9 @@ import React, {
       const inst = autocomplete<TItem>({
         ...(props as AutocompleteOptions<TItem>),
         container: containerRef.current,
+        classNames: {
+          submitButton: "my-autocomplete-submit"
+        },
         // For React 18 integration:
         renderer: { createElement, Fragment, render: () => {} },
         render({ children }, root) {
